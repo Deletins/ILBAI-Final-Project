@@ -1,0 +1,3 @@
+numpy>=1.24
+matplotlib>=3.7
+pyTsetlinMachine>=0.6.6
