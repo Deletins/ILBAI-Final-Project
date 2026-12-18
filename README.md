@@ -32,12 +32,12 @@ Requires **Python 3.13** (for the `shadowprover` wheel) and a local build of hig
 
 ```bash
 # 1. Build higher-order E-prover
-git clone [https://github.com/eprover/eprover](https://github.com/eprover/eprover)
+git clone https://github.com/eprover/eprover
 cd eprover && ./configure --enable-ho && make rebuild
 cd ..
 
 # 2. Install Python dependencies (in a Python 3.13 virtual environment)
-pip install [https://shadowprover-spectra.s3.amazonaws.com/py313/shadowprover-1.2.59-py3-none-any.whl](https://shadowprover-spectra.s3.amazonaws.com/py313/shadowprover-1.2.59-py3-none-any.whl)
+pip install https://shadowprover-spectra.s3.amazonaws.com/py313/shadowprover-1.2.59-py3-none-any.whl
 pip install python-Levenshtein pyTsetlinMachine matplotlib numpy
 
 # 3. Point ShadowProver to your local eprover directory and run the 30-seed benchmark
